@@ -1,4 +1,4 @@
-Social Sentiment AI
+(Social Sentiment AI)
 
 The repository contains open source API implementation of social sentiment AI engine. It serves for following purposes
 
@@ -6,10 +6,11 @@ The repository contains open source API implementation of social sentiment AI en
 
 -Conducting post on social media based on predicted scenario.
 
-Technology used
+(Technology used)
 
 Open Source, AI, Sentiment analysis
 
 
-External API:
+(External API)
+
 BeautifulSoup, Selenium, Tweepy, Twitter
